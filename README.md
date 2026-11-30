@@ -5,7 +5,7 @@ AI 엔지니어를 목표로 하고 있습니다.
 학부 연구생으로 LangChain 기반 의료 AI 에이전트와 RAG 챗봇을 만들었고,
 인턴으로 일하면서는 운영 중인 CCTV 관제 시스템에 비전 모델과 VLM 판독을 붙이고, 학습 데이터 수집 플랫폼과 관제 시스템의 화면·서버를 만들었습니다.
 모델과 데이터는 Python으로, 서비스는 TypeScript와 Go로 만들고, 학습 점수보다 실제 데이터에서 얼마나 맞는지를 먼저 재 보는 편입니다.
-구현에는 AI 코딩 도구를 쓰고, 설계 결정과 검증은 직접 합니다.
+설계 아이디어를 적극적으로 제안하고, 구현에는 AI 코딩 도구를 활용합니다.
 
 📂 [포트폴리오](https://github.com/tommyoon0827/portfolio) · 📝 [velog](https://velog.io/@rosyoon/posts)
 
@@ -26,7 +26,7 @@ AI 엔지니어를 목표로 하고 있습니다.
 | 프로젝트 | 무엇을 | 결과 |
 |---|---|---|
 | [걷기·서기 판정](https://github.com/tommyoon0827/portfolio/tree/main/walk-stand-classification) | 사람의 걷기/서기를 프레임 간 이동량으로 판정 | 균형 정확도 75.5% (기저 50%), 추가 연산 없음. 지금은 운영 중단 |
-| [화분·야구방망이 탐지](https://github.com/tommyoon0827/portfolio/tree/main/potbat-detection) | 공개 데이터가 없는 2클래스 경량 탐지 모델 (YOLO12n) | 미탐률 44% → 14%, 범용 탐지 성능 손실 없음 |
+| [화분·야구방망이 탐지](https://github.com/tommyoon0827/portfolio/tree/main/potbat-detection) | 방망이 공개 데이터가 거의 없는 2클래스 경량 탐지 모델 (YOLO12n) | 미탐률 44% → 14%, 범용 탐지 성능 손실 없음 |
 | [라벨링 도구](https://github.com/tommyoon0827/portfolio/tree/main/cctv-labeling-tool) | 영상→프레임→YOLO 데이터셋 자동화 + 검수 모드 | 걷기·서기 판정·화분 탐지 두 모델의 학습·검수 데이터를 생산 |
 | [학습 데이터 수집](https://github.com/tommyoon0827/portfolio/tree/main/training-dataset-collection) | 모델 배포 플랫폼에 재학습 데이터 수집·자동 검사·검수·릴리스 기능 추가 | YARA 규칙 작동률 0.2% → 93.9%, 정상 파일 26,768개에서 오탐 0건 |
 
